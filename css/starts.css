@@ -28,8 +28,8 @@ a{
 
 .search-bar button {
     padding: 6px 10px;
-    background: rgb(44, 90, 216);
-    color: rgb(16, 8, 32);
+    background: rgb(0, 1, 2);
+    color: rgb(254, 253, 255);
     border: none;
     cursor: pointer;
     border-radius: 7px;
@@ -94,7 +94,7 @@ nav a{
     text-align: center;
     text-decoration: none;
     padding: 10px 0;
-    color: #b9b6e6;
+    color: #ffffff;
 }
 
 nav li:hover{
